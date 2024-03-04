@@ -58,3 +58,10 @@ while low <= high:
 
 ***
 # Running Time
+Running Time dalam algoritma adalah waktu yang dibutuhkan oleh algoritma untuk menyelesaikan masalah yang telah diberikan. Salah satu contoh mudah adalah penggunaan Binary Search, dengan menggunakan Binary Search itu membantu mengurangi Running Time.
+
+## Big O notation
+Notasi Big O digunakan dalam analisis pertumbuhan dari algoritma, dan bertujuan untuk memudahkan kita dengan memberi gambaran umum seberapa cepat algoritma menyelesaikan masalah.
+contoh
+1. Big O linear (O(n)) yaitu kecepatan algoritma yang berkembang secara linear dengan input atau seperti simple search menggunakan metode satu-satu dalam menyelesaikan masalah 
+2. Big O logarithmic (O(log n)) yaitu kecepatan algoritma yang berkembang secara logarithmic dengan input atau seperti binary search
