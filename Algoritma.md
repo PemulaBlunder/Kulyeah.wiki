@@ -27,7 +27,7 @@ Dengan nilai n adalah panjang dari list yang akan kita search.
 ## Contoh cara kerja Binary Search
 Misalnya kita disini mencari angka 14 di dalam list dibawah
 
-![](https://cdn.discordapp.com/attachments/776073635982475265/1214229120842469457/Untitled.png?ex=65f859fd&is=65e5e4fd&hm=f0e243419a7f01e1530807ea89dde31d41ffd1d6dc1c9b0c535e07ae64fdea20&)
+![](https://cdn.discordapp.com/attachments/776073635982475265/1214245965532237914/710f7c70-c781-434d-80a4-d892c2c720e1.png?ex=65f869ad&is=65e5f4ad&hm=cc3b6ed77726d4530f2626457093f77e1c7beda8dffa44cb339e3330465967ff&)
 ```Pyhton
 def binary_search(arr, look):
     low = 0
