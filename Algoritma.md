@@ -55,3 +55,6 @@ while low <= high:
 * Karena nilai di index 3 adalah 9 dan 9 < 14 maka program akan masuk di percabangan if, dimana low = 3+1
 * Kembali ke proses mid = ((6+4)//2) yang bernilai 5
 * Program mengecek apakah index 5 adalah 14, ternyata benar maka akan masuk di percabangan else dimana akan mengembalikan nilai mid yaitu 5
+
+***
+# Running Time
