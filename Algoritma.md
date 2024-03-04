@@ -26,7 +26,6 @@ mt.log(n,2)
 ```
 Dengan nilai n adalah panjang dari list yang akan kita search.
 
-***
 ## Contoh cara kerja Binary Search
 Misalnya kita disini mencari angka 14 di dalam list dibawah
 
