@@ -12,6 +12,7 @@ test_list=[2,9,4,1,8]
 test_sort=sorted(test_list)
 test_sort
 ```
+![](https://cdn.discordapp.com/attachments/776073635982475265/1214245965532237914/710f7c70-c781-434d-80a4-d892c2c720e1.png?ex=65f869ad&is=65e5f4ad&hm=cc3b6ed77726d4530f2626457093f77e1c7beda8dffa44cb339e3330465967ff&)
 ## Binary Search Vs Simple Search
 Simple search adalah metode dasar untuk mencari suatu angka/kata dalam suatu list, ``for i in test_list``. 
 
