@@ -8,8 +8,6 @@ atau ke kiri (*ke angka yang lebih kecil)
 * Umumnya Binary Search akan mengeluarkan Output index dimana angka yang anda cari berada 
 * Syarat Binary search, list harus urut terlebih dahulu dari terkecil hingga terbesar seperti: ``[0,1,2,3,4,5,15,10]``
 ```Pyhton
-#anda dapat menggunakan fitur sort yang telah ter build-in dalam pyhton jika list anda belum urut
-
 test_list=[2,9,4,1,8]
 test_sort=sorted(test_list)
 test_sort
